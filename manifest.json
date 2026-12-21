@@ -1,7 +1,7 @@
 {
-  "latest": "0.3",
-  "app_min": "0.3",
-  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.3.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.3.zip"},
-  "notes": "0.3: datos reales, Trorks con sus armas",
+  "latest": "0.4",
+  "app_min": "0.4",
+  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.4.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.4.zip"},
+  "notes": "0.4: las 4 zonas de Orbis con sus enemigos y jefes",
   "layers": {}
 }
