@@ -1,7 +1,7 @@
 {
-  "latest": "0.5",
-  "app_min": "0.4",
-  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.4.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.4.zip"},
-  "notes": "0.5: creador de avatar, 6 clases y actualizador automático",
-  "layers": {"0.5": {"android": {"file": "capa-0.5-android.pck", "size": 693060, "md5": "eb3ef71d2e90af5b55a04f7aec66f984"},"windows": {"file": "capa-0.5-windows.pck", "size": 693060, "md5": "eb3ef71d2e90af5b55a04f7aec66f984"}}}
+  "latest": "0.6",
+  "app_min": "0.6",
+  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.6.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.6.zip"},
+  "notes": "0.6: interfaz original de Hytale (HUD, menús, iconos, fondos y música del cliente)",
+  "layers": {}
 }
