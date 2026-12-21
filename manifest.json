@@ -1,0 +1,7 @@
+{
+  "latest": "0.12",
+  "app_min": "0.12",
+  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/releases/latest", "windows": "https://github.com/moportor6-art/Hytale-Survivor/releases/latest"},
+  "notes": "Base con actualizador",
+  "layers": {}
+}
