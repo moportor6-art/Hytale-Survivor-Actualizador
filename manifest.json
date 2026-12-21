@@ -1,7 +1,7 @@
 {
-  "latest": "0.12",
-  "app_min": "0.12",
-  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/releases/latest", "windows": "https://github.com/moportor6-art/Hytale-Survivor/releases/latest"},
-  "notes": "Base con actualizador",
+  "latest": "0.3",
+  "app_min": "0.3",
+  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.3.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.3.zip"},
+  "notes": "0.3: datos reales, Trorks con sus armas",
   "layers": {}
 }
