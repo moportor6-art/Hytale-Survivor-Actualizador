@@ -1,7 +1,7 @@
 {
-  "latest": "0.6",
+  "latest": "0.7",
   "app_min": "0.6",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.6.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.6.zip"},
-  "notes": "0.6: interfaz original de Hytale (HUD, menús, iconos, fondos y música del cliente)",
-  "layers": {}
+  "notes": "0.7: materiales, mesa de trabajo, armas por tier, mejoras permanentes y cosméticos raros",
+  "layers": {"0.7": {"android": {"file": "capa-0.7-android.pck", "size": 1287652, "md5": "c42f17f5488eb4dc46d094281a0ad2ab"},"windows": {"file": "capa-0.7-windows.pck", "size": 1287652, "md5": "c42f17f5488eb4dc46d094281a0ad2ab"}}}
 }
