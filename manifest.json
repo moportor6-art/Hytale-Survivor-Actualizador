@@ -1,7 +1,7 @@
 {
-  "latest": "0.93",
+  "latest": "1.99",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "0.93: arreglo de la preparación de mods en Android; incluye las pantallas de carga (1.98) y todo lo anterior",
-  "layers": {}
+  "notes": "Armas bien puestas en la mano (ya no apuntan arriba ni se clavan en el cuerpo); también en enemigos",
+  "layers": {"1.99": {"android": {"file": "capa-1.99-android.pck", "size": 19848, "md5": "d5ebc2d7fefd692f700827bc139946fd"},"windows": {"file": "capa-1.99-windows.pck", "size": 19848, "md5": "d5ebc2d7fefd692f700827bc139946fd"}}}
 }
