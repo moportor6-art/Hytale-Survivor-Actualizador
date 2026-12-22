@@ -1,7 +1,7 @@
 {
-  "latest": "1.4",
+  "latest": "1.5",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Climas originales por zona (lluvia, tormentas con rayos, tormenta de arena, ventisca, ceniza, auroras) y la Luna de sangre.",
-  "layers": {"1.4": {"android": {"file": "capa-1.4-android.pck", "size": 2066484, "md5": "c893876645971b758385992c3a448428"},"windows": {"file": "capa-1.4-windows.pck", "size": 2066484, "md5": "c893876645971b758385992c3a448428"}}}
+  "notes": "Recuerdos y Códice con las notas de lore, 11 runas modificadoras y mochilas que guardan consumibles para la siguiente partida.",
+  "layers": {"1.5": {"android": {"file": "capa-1.5-android.pck", "size": 2084808, "md5": "c3d7cb5d1fb52158603d76a016d9ea94"},"windows": {"file": "capa-1.5-windows.pck", "size": 2084808, "md5": "c3d7cb5d1fb52158603d76a016d9ea94"}}}
 }
