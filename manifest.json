@@ -1,7 +1,7 @@
 {
-  "latest": "1.9",
+  "latest": "1.91",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Cargador de mods: importa mods de Hytale (.jar/.zip) desde Ajustes. Sus enemigos salen en las oleadas y sus armas se pueden equipar",
-  "layers": {"1.9": {"android": {"file": "capa-1.9-android.pck", "size": 2178316, "md5": "68cbd95793dc242c155917c9dbc5e214"},"windows": {"file": "capa-1.9-windows.pck", "size": 2178316, "md5": "68cbd95793dc242c155917c9dbc5e214"}}}
+  "notes": "Mods adaptados: Metal Mobs por zona, reliquias de Wan, jefes y Noche de Halloween de Endgame, jefes de la Cripta y Cartas del Diablo de MAJOR DUNGEONS, armaduras y familiares de mods",
+  "layers": {"1.91": {"android": {"file": "capa-1.91-android.pck", "size": 2208664, "md5": "6fa05341cabfe21c99cd9bd653a932a3"},"windows": {"file": "capa-1.91-windows.pck", "size": 2208664, "md5": "6fa05341cabfe21c99cd9bd653a932a3"}}}
 }
