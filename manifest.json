@@ -1,7 +1,7 @@
 {
-  "latest": "0.93",
+  "latest": "0.931",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.93: mundo destructible y recolección (talar, picar rocas y vetas, picos y hachas reales, horno, explosiones con cráteres), editor del HUD completo y nuevos ajustes",
-  "layers": {"0.93": {"android": {"file": "capa-0.93-android.pck", "size": 1877024, "md5": "ca518ebee160d71080295f54e1c143a5"},"windows": {"file": "capa-0.93-windows.pck", "size": 1877024, "md5": "ca518ebee160d71080295f54e1c143a5"}}}
+  "notes": "0.93.1: arbustos y cactus rompibles, hoces y palas, montículos con cofres enterrados, barriles explosivos, bombas y mapa de la zona",
+  "layers": {"0.931": {"android": {"file": "capa-0.931-android.pck", "size": 1890324, "md5": "f8deea4bd9f1f7f135a6be7214c37876"},"windows": {"file": "capa-0.931-windows.pck", "size": 1890324, "md5": "f8deea4bd9f1f7f135a6be7214c37876"}}}
 }
