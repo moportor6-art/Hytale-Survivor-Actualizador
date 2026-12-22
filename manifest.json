@@ -1,7 +1,7 @@
 {
-  "latest": "2.09",
+  "latest": "2.10",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Raíles y vagoneta en la mina; granja con gallinero y animales capturados que producen",
-  "layers": {"2.09": {"android": {"file": "capa-2.09-android.pck", "size": 2147608, "md5": "f3060f650ca745815d54656d4cfdc3a5"},"windows": {"file": "capa-2.09-windows.pck", "size": 2147608, "md5": "f3060f650ca745815d54656d4cfdc3a5"}}}
+  "notes": "Campamento: coloca los muebles del juego, con tu huerto, gallinero y animales",
+  "layers": {"2.10": {"android": {"file": "capa-2.10-android.pck", "size": 2158284, "md5": "7722c39fc5cea6c5c19ca8d492e0944b"},"windows": {"file": "capa-2.10-windows.pck", "size": 2158284, "md5": "7722c39fc5cea6c5c19ca8d492e0944b"}}}
 }
