@@ -1,7 +1,7 @@
 {
-  "latest": "2.07",
+  "latest": "2.08",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Modo pacífico: sin monstruos ni tiempo para picar, talar, pescar, capturar y bajar a la mina",
-  "layers": {"2.07": {"android": {"file": "capa-2.07-android.pck", "size": 2135204, "md5": "47924079954b26a3210dd635b39692da"},"windows": {"file": "capa-2.07-windows.pck", "size": 2135204, "md5": "47924079954b26a3210dd635b39692da"}}}
+  "notes": "Rastreo de caza: huellas que llevan a presas, zarpazos de depredadores campeones y trampa de caza",
+  "layers": {"2.08": {"android": {"file": "capa-2.08-android.pck", "size": 2141480, "md5": "9b9be9a4b5791262c4219ed3e4667096"},"windows": {"file": "capa-2.08-windows.pck", "size": 2141480, "md5": "9b9be9a4b5791262c4219ed3e4667096"}}}
 }
