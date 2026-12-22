@@ -1,7 +1,7 @@
 {
-  "latest": "1.61",
+  "latest": "1.7",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Campo de fuerza visible en los límites del mapa (ya no hay muros invisibles).",
-  "layers": {"1.61": {"android": {"file": "capa-1.61-android.pck", "size": 2112588, "md5": "cd5e88cd2f613aa7fdf058826c400c0a"},"windows": {"file": "capa-1.61-windows.pck", "size": 2112588, "md5": "cd5e88cd2f613aa7fdf058826c400c0a"}}}
+  "notes": "Modo aventura (zonas 1→4 seguidas con cinemáticas) y modo infinito (oleadas sin final con tienda).",
+  "layers": {"1.7": {"android": {"file": "capa-1.7-android.pck", "size": 2134148, "md5": "f456d24c05877e338d45f93344aaccc9"},"windows": {"file": "capa-1.7-windows.pck", "size": 2134148, "md5": "f456d24c05877e338d45f93344aaccc9"}}}
 }
