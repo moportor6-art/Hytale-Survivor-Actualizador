@@ -1,7 +1,7 @@
 {
-  "latest": "0.952",
+  "latest": "0.953",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.95.2: armaduras por piezas, mascotas (gato, perro, corgi, zorro), emotes, tótem de lentitud, trampa de fuego y música de noche",
-  "layers": {"0.952": {"android": {"file": "capa-0.952-android.pck", "size": 1971472, "md5": "03c66ba6e710d06241d24f20f84cb342"},"windows": {"file": "capa-0.952-windows.pck", "size": 1971472, "md5": "03c66ba6e710d06241d24f20f84cb342"}}}
+  "notes": "0.95.3: el menú principal se compacta para que todo quepa (Salir ya no se corta)",
+  "layers": {"0.953": {"android": {"file": "capa-0.953-android.pck", "size": 1971952, "md5": "84ed1ac632ca77097c9caa08748a7836"},"windows": {"file": "capa-0.953-windows.pck", "size": 1971952, "md5": "84ed1ac632ca77097c9caa08748a7836"}}}
 }
