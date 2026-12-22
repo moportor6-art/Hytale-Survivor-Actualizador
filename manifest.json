@@ -1,7 +1,7 @@
 {
-  "latest": "2.0",
+  "latest": "2.01",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Modo minería: Mina profunda con 5 capas, picar bloques y vetas, gemas, cofres y jefe",
-  "layers": {"2.0": {"android": {"file": "capa-2.0-android.pck", "size": 1927756, "md5": "c2a9942cbb353725a1cbf45f10e57e40"},"windows": {"file": "capa-2.0-windows.pck", "size": 1927756, "md5": "c2a9942cbb353725a1cbf45f10e57e40"}}}
+  "notes": "Estados alterados del Hytale original: veneno, quemadura, frío y congelación, enraizado, aturdido, vulnerable; enemigos y armas que los aplican",
+  "layers": {"2.01": {"android": {"file": "capa-2.01-android.pck", "size": 1996660, "md5": "cbe83ca6b635b2e9e878495da9ec8aed"},"windows": {"file": "capa-2.01-windows.pck", "size": 1996660, "md5": "cbe83ca6b635b2e9e878495da9ec8aed"}}}
 }
