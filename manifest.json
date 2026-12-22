@@ -1,7 +1,7 @@
 {
-  "latest": "0.91",
+  "latest": "0.92",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.91: logo, paquete completo de contenido (última instalación manual del roadmap) y actualizador con progreso y reintentos",
-  "layers": {}
+  "notes": "0.92: salto, planeador, esquivas y parkour, sprint, guardia y parry, ataques cargados, Signature por clase y runas",
+  "layers": {"0.92": {"android": {"file": "capa-0.92-android.pck", "size": 1819776, "md5": "d7bde8d274fdc2830ec4a5944253cb26"},"windows": {"file": "capa-0.92-windows.pck", "size": 1819776, "md5": "d7bde8d274fdc2830ec4a5944253cb26"}}}
 }
