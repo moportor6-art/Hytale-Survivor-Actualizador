@@ -1,7 +1,7 @@
 {
-  "latest": "1.99",
+  "latest": "2.0",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Armas bien puestas en la mano (ya no apuntan arriba ni se clavan en el cuerpo); también en enemigos",
-  "layers": {"1.99": {"android": {"file": "capa-1.99-android.pck", "size": 19848, "md5": "d5ebc2d7fefd692f700827bc139946fd"},"windows": {"file": "capa-1.99-windows.pck", "size": 19848, "md5": "d5ebc2d7fefd692f700827bc139946fd"}}}
+  "notes": "Modo minería: Mina profunda con 5 capas, picar bloques y vetas, gemas, cofres y jefe",
+  "layers": {"2.0": {"android": {"file": "capa-2.0-android.pck", "size": 1927756, "md5": "c2a9942cbb353725a1cbf45f10e57e40"},"windows": {"file": "capa-2.0-windows.pck", "size": 1927756, "md5": "c2a9942cbb353725a1cbf45f10e57e40"}}}
 }
