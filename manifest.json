@@ -1,7 +1,7 @@
 {
-  "latest": "1.6",
+  "latest": "1.61",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Brecha goblin completa con la llave de Las Profundidades y dos mapas especiales: Laboratorio goblin y Templo olvidado.",
-  "layers": {"1.6": {"android": {"file": "capa-1.6-android.pck", "size": 2096120, "md5": "1136403db82638be77de7c62eb72713c"},"windows": {"file": "capa-1.6-windows.pck", "size": 2096120, "md5": "1136403db82638be77de7c62eb72713c"}}}
+  "notes": "Campo de fuerza visible en los límites del mapa (ya no hay muros invisibles).",
+  "layers": {"1.61": {"android": {"file": "capa-1.61-android.pck", "size": 2112588, "md5": "cd5e88cd2f613aa7fdf058826c400c0a"},"windows": {"file": "capa-1.61-windows.pck", "size": 2112588, "md5": "cd5e88cd2f613aa7fdf058826c400c0a"}}}
 }
