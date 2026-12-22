@@ -1,7 +1,7 @@
 {
-  "latest": "0.931",
+  "latest": "0.94",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.93.1: arbustos y cactus rompibles, hoces y palas, montículos con cofres enterrados, barriles explosivos, bombas y mapa de la zona",
-  "layers": {"0.931": {"android": {"file": "capa-0.931-android.pck", "size": 1890324, "md5": "f8deea4bd9f1f7f135a6be7214c37876"},"windows": {"file": "capa-0.931-windows.pck", "size": 1890324, "md5": "f8deea4bd9f1f7f135a6be7214c37876"}}}
+  "notes": "0.94: pociones y comida, estados alterados, kunais, tótem de curación, trampa y torreta, bestiario, minimapa, cofres malditos, brecha goblin y ciclo día/noche",
+  "layers": {"0.94": {"android": {"file": "capa-0.94-android.pck", "size": 1930936, "md5": "4c31cc317610cbc44b5a98d8e30533a3"},"windows": {"file": "capa-0.94-windows.pck", "size": 1930936, "md5": "4c31cc317610cbc44b5a98d8e30533a3"}}}
 }
