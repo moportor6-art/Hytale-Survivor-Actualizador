@@ -1,7 +1,7 @@
 {
-  "latest": "1.95",
+  "latest": "1.96",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Perfil de PC: estanques, oasis, lagos helados y lava con reflejos, oleaje y las texturas originales",
-  "layers": {"1.95": {"android": {"file": "capa-1.95-android.pck", "size": 2250248, "md5": "63b575b869ba6e082d4cf3b7db1bbb1d"},"windows": {"file": "capa-1.95-windows.pck", "size": 2250248, "md5": "63b575b869ba6e082d4cf3b7db1bbb1d"}}}
+  "notes": "Mods: armas con sus propias partículas y animaciones, movimientos especiales de las reliquias, partículas de los jefes de mods y mascotas de jefe de Endgame",
+  "layers": {"1.96": {"android": {"file": "capa-1.96-android.pck", "size": 2272016, "md5": "f800bc7440af7121689935facda4ba1a"},"windows": {"file": "capa-1.96-windows.pck", "size": 2272016, "md5": "f800bc7440af7121689935facda4ba1a"}}}
 }
