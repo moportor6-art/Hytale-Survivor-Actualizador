@@ -1,7 +1,7 @@
 {
-  "latest": "1.0",
+  "latest": "1.01",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Versión 1.0: final del modo Survivor, copia de seguridad del progreso (Ajustes), los proyectiles ya no atraviesan enemigos con tirones y menú más limpio.",
-  "layers": {"1.0": {"android": {"file": "capa-1.0-android.pck", "size": 2011548, "md5": "049f581e09305366de18d9b4bc53d516"},"windows": {"file": "capa-1.0-windows.pck", "size": 2011548, "md5": "049f581e09305366de18d9b4bc53d516"}}}
+  "notes": "Audio: vuelve la música de día de cada zona, música de jefe e invasión, y sonidos nuevos (daño, pociones, comida, ataques enemigos, lobos, mesa de trabajo).",
+  "layers": {"1.01": {"android": {"file": "capa-1.01-android.pck", "size": 2016856, "md5": "35b5294ca08be47a6598e0eac2482e32"},"windows": {"file": "capa-1.01-windows.pck", "size": 2016856, "md5": "35b5294ca08be47a6598e0eac2482e32"}}}
 }
