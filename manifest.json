@@ -1,7 +1,7 @@
 {
-  "latest": "2.04",
+  "latest": "2.05",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Pesca: trampa de pesca y los 30 peces del juego en estanques, oasis, lagos helados y lava",
-  "layers": {"2.04": {"android": {"file": "capa-2.04-android.pck", "size": 2058848, "md5": "82a93b592834c2b7758e0d4fcf8b9838"},"windows": {"file": "capa-2.04-windows.pck", "size": 2058848, "md5": "82a93b592834c2b7758e0d4fcf8b9838"}}}
+  "notes": "Huerto: semillas y cultivos del juego, azadas, regadera, fertilizante, poción de crecimiento, cocina y alquimia",
+  "layers": {"2.05": {"android": {"file": "capa-2.05-android.pck", "size": 2080224, "md5": "db07fb60357760f1f18d92837fedfacb"},"windows": {"file": "capa-2.05-windows.pck", "size": 2080224, "md5": "db07fb60357760f1f18d92837fedfacb"}}}
 }
