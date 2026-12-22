@@ -1,7 +1,7 @@
 {
-  "latest": "1.91",
+  "latest": "1.92",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Mods adaptados: Metal Mobs por zona, reliquias de Wan, jefes y Noche de Halloween de Endgame, jefes de la Cripta y Cartas del Diablo de MAJOR DUNGEONS, armaduras y familiares de mods",
-  "layers": {"1.91": {"android": {"file": "capa-1.91-android.pck", "size": 2208664, "md5": "6fa05341cabfe21c99cd9bd653a932a3"},"windows": {"file": "capa-1.91-windows.pck", "size": 2208664, "md5": "6fa05341cabfe21c99cd9bd653a932a3"}}}
+  "notes": "Monturas: caballo, camello y carnero (y caballos de guerra y lobos con MAJOR DUNGEONS). Botón Montar o tecla B",
+  "layers": {"1.92": {"android": {"file": "capa-1.92-android.pck", "size": 2219964, "md5": "358b8950137022e5bffcd6baa0fd7ae2"},"windows": {"file": "capa-1.92-windows.pck", "size": 2219964, "md5": "358b8950137022e5bffcd6baa0fd7ae2"}}}
 }
