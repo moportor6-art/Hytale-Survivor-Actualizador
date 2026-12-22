@@ -1,7 +1,7 @@
 {
-  "latest": "2.17",
+  "latest": "2.18",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "118 logros, todos con premio (materiales, cosméticos, monturas y mascotas)",
-  "layers": {"2.17": {"android": {"file": "capa-2.17-android.pck", "size": 2257232, "md5": "45723fa9cf0df7b9bea40432f0cf5793"},"windows": {"file": "capa-2.17-windows.pck", "size": 2257232, "md5": "45723fa9cf0df7b9bea40432f0cf5793"}}}
+  "notes": "Objetivos de Hytale en partida: marcador, campamentos trork con cofre, recompensas, recoger y derrotar",
+  "layers": {"2.18": {"android": {"file": "capa-2.18-android.pck", "size": 2274204, "md5": "643caed89cff7af101a4278e58f72ae3"},"windows": {"file": "capa-2.18-windows.pck", "size": 2274204, "md5": "643caed89cff7af101a4278e58f72ae3"}}}
 }
