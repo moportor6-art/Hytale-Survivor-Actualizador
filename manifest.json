@@ -1,7 +1,7 @@
 {
-  "latest": "0.92",
+  "latest": "1.98",
   "app_min": "0.92",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.92.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.92.zip"},
-  "notes": "APK/EXE 0.92: los 5 mods vienen incluidos en el juego (con sus créditos). Incluye todo lo de la capa 1.97",
-  "layers": {}
+  "notes": "Pantallas de carga de Hytale con barra y porcentaje (mods y al crear partida)",
+  "layers": {"1.98": {"android": {"file": "capa-1.98-android.pck", "size": 1834244, "md5": "bbfb74246e37d82303351658cb9955f8"},"windows": {"file": "capa-1.98-windows.pck", "size": 1834244, "md5": "bbfb74246e37d82303351658cb9955f8"}}}
 }
