@@ -1,7 +1,7 @@
 {
-  "latest": "1.81",
+  "latest": "1.9",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Física de pelo: colas, trenzas y mechones largos se mueven al correr, girar, frenar y saltar",
-  "layers": {"1.81": {"android": {"file": "capa-1.81-android.pck", "size": 2149712, "md5": "302fdca8edf9eda07048cde76cc90a4b"},"windows": {"file": "capa-1.81-windows.pck", "size": 2149712, "md5": "302fdca8edf9eda07048cde76cc90a4b"}}}
+  "notes": "Cargador de mods: importa mods de Hytale (.jar/.zip) desde Ajustes. Sus enemigos salen en las oleadas y sus armas se pueden equipar",
+  "layers": {"1.9": {"android": {"file": "capa-1.9-android.pck", "size": 2178316, "md5": "68cbd95793dc242c155917c9dbc5e214"},"windows": {"file": "capa-1.9-windows.pck", "size": 2178316, "md5": "68cbd95793dc242c155917c9dbc5e214"}}}
 }
