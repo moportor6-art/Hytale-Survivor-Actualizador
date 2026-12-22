@@ -1,7 +1,7 @@
 {
-  "latest": "2.11",
+  "latest": "2.12",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Construir en el campamento con los bloques que picas y talas",
-  "layers": {"2.11": {"android": {"file": "capa-2.11-android.pck", "size": 2163212, "md5": "f50aad64860cc989a521a36d0c3d244e"},"windows": {"file": "capa-2.11-windows.pck", "size": 2163212, "md5": "f50aad64860cc989a521a36d0c3d244e"}}}
+  "notes": "Crafteo con recetas reales: 9 bancos del juego, 262 recetas (tablones, ladrillos, bloques, comida, pociones)",
+  "layers": {"2.12": {"android": {"file": "capa-2.12-android.pck", "size": 2181292, "md5": "861992648d73704ae2ace1c4a3296827"},"windows": {"file": "capa-2.12-windows.pck", "size": 2181292, "md5": "861992648d73704ae2ace1c4a3296827"}}}
 }
