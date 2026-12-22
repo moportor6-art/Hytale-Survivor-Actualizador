@@ -1,7 +1,7 @@
 {
-  "latest": "2.10",
+  "latest": "2.11",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Campamento: coloca los muebles del juego, con tu huerto, gallinero y animales",
-  "layers": {"2.10": {"android": {"file": "capa-2.10-android.pck", "size": 2158284, "md5": "7722c39fc5cea6c5c19ca8d492e0944b"},"windows": {"file": "capa-2.10-windows.pck", "size": 2158284, "md5": "7722c39fc5cea6c5c19ca8d492e0944b"}}}
+  "notes": "Construir en el campamento con los bloques que picas y talas",
+  "layers": {"2.11": {"android": {"file": "capa-2.11-android.pck", "size": 2163212, "md5": "f50aad64860cc989a521a36d0c3d244e"},"windows": {"file": "capa-2.11-windows.pck", "size": 2163212, "md5": "f50aad64860cc989a521a36d0c3d244e"}}}
 }
