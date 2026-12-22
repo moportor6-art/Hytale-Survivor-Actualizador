@@ -1,7 +1,7 @@
 {
-  "latest": "2.08",
+  "latest": "2.09",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Rastreo de caza: huellas que llevan a presas, zarpazos de depredadores campeones y trampa de caza",
-  "layers": {"2.08": {"android": {"file": "capa-2.08-android.pck", "size": 2141480, "md5": "9b9be9a4b5791262c4219ed3e4667096"},"windows": {"file": "capa-2.08-windows.pck", "size": 2141480, "md5": "9b9be9a4b5791262c4219ed3e4667096"}}}
+  "notes": "Raíles y vagoneta en la mina; granja con gallinero y animales capturados que producen",
+  "layers": {"2.09": {"android": {"file": "capa-2.09-android.pck", "size": 2147608, "md5": "f3060f650ca745815d54656d4cfdc3a5"},"windows": {"file": "capa-2.09-windows.pck", "size": 2147608, "md5": "f3060f650ca745815d54656d4cfdc3a5"}}}
 }
