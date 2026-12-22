@@ -1,7 +1,7 @@
 {
-  "latest": "2.18",
+  "latest": "2.19",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Objetivos de Hytale en partida: marcador, campamentos trork con cofre, recompensas, recoger y derrotar",
-  "layers": {"2.18": {"android": {"file": "capa-2.18-android.pck", "size": 2274204, "md5": "643caed89cff7af101a4278e58f72ae3"},"windows": {"file": "capa-2.18-windows.pck", "size": 2274204, "md5": "643caed89cff7af101a4278e58f72ae3"}}}
+  "notes": "Desafíos por zona y premios por nivel de Memorias (cierra la 2.8)",
+  "layers": {"2.19": {"android": {"file": "capa-2.19-android.pck", "size": 2281752, "md5": "42415ce34aa09b6d390772d0bd771d68"},"windows": {"file": "capa-2.19-windows.pck", "size": 2281752, "md5": "42415ce34aa09b6d390772d0bd771d68"}}}
 }
