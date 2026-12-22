@@ -1,7 +1,7 @@
 {
-  "latest": "1.92",
+  "latest": "1.93",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Monturas: caballo, camello y carnero (y caballos de guerra y lobos con MAJOR DUNGEONS). Botón Montar o tecla B",
-  "layers": {"1.92": {"android": {"file": "capa-1.92-android.pck", "size": 2219964, "md5": "358b8950137022e5bffcd6baa0fd7ae2"},"windows": {"file": "capa-1.92-windows.pck", "size": 2219964, "md5": "358b8950137022e5bffcd6baa0fd7ae2"}}}
+  "notes": "Perfil gráfico Hytale original (PC): cielo, nubes, sol, luna, luz y niebla del juego original hora a hora; cámara Como en Hytale",
+  "layers": {"1.93": {"android": {"file": "capa-1.93-android.pck", "size": 2232320, "md5": "9e29f9f665bea42d82ff8d1e15b6f241"},"windows": {"file": "capa-1.93-windows.pck", "size": 2232320, "md5": "9e29f9f665bea42d82ff8d1e15b6f241"}}}
 }
