@@ -1,7 +1,7 @@
 {
-  "latest": "1.11",
+  "latest": "1.2",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "26 enemigos nuevos del juego original (4 de ellos a distancia por zona) y un mini-jefe nuevo por zona al minuto 16.",
-  "layers": {"1.11": {"android": {"file": "capa-1.11-android.pck", "size": 2029192, "md5": "6733e31cd4fb9aa2a61517856da223d5"},"windows": {"file": "capa-1.11-windows.pck", "size": 2029192, "md5": "6733e31cd4fb9aa2a61517856da223d5"}}}
+  "notes": "Jefes nuevos: cada partida el jefe sale al azar (Señor del Festín, Gobliterador de 3 fases, Dragones de Escarcha y Brasas, Oso del Vacío) con sus ataques especiales.",
+  "layers": {"1.2": {"android": {"file": "capa-1.2-android.pck", "size": 2039984, "md5": "f1cf0f5d14c839962bdc43ecec15b065"},"windows": {"file": "capa-1.2-windows.pck", "size": 2039984, "md5": "f1cf0f5d14c839962bdc43ecec15b065"}}}
 }
