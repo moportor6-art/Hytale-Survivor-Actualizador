@@ -1,7 +1,7 @@
 {
-  "latest": "0.92",
+  "latest": "0.93",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.92: salto, planeador, esquivas y parkour, sprint, guardia y parry, ataques cargados, Signature por clase y runas",
-  "layers": {"0.92": {"android": {"file": "capa-0.92-android.pck", "size": 1819776, "md5": "d7bde8d274fdc2830ec4a5944253cb26"},"windows": {"file": "capa-0.92-windows.pck", "size": 1819776, "md5": "d7bde8d274fdc2830ec4a5944253cb26"}}}
+  "notes": "0.93: mundo destructible y recolección (talar, picar rocas y vetas, picos y hachas reales, horno, explosiones con cráteres), editor del HUD completo y nuevos ajustes",
+  "layers": {"0.93": {"android": {"file": "capa-0.93-android.pck", "size": 1877024, "md5": "ca518ebee160d71080295f54e1c143a5"},"windows": {"file": "capa-0.93-windows.pck", "size": 1877024, "md5": "ca518ebee160d71080295f54e1c143a5"}}}
 }
