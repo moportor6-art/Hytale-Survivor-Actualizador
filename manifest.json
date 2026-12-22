@@ -1,7 +1,7 @@
 {
-  "latest": "0.8",
+  "latest": "0.9",
   "app_min": "0.8",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.8.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.8.zip"},
-  "notes": "0.8: partículas y efectos originales de Hytale (golpes, hechizos, muertes, clima)",
-  "layers": {}
+  "notes": "0.9: todas las familias de enemigos, élites, mini-jefes e invasión del Vacío",
+  "layers": {"0.9": {"android": {"file": "capa-0.9-android.pck", "size": 93948, "md5": "84c0879253f9bc9a44eb424715c706f0"},"windows": {"file": "capa-0.9-windows.pck", "size": 93948, "md5": "84c0879253f9bc9a44eb424715c706f0"}}}
 }
