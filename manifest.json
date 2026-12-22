@@ -1,7 +1,7 @@
 {
-  "latest": "2.01",
+  "latest": "2.02",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Estados alterados del Hytale original: veneno, quemadura, frío y congelación, enraizado, aturdido, vulnerable; enemigos y armas que los aplican",
-  "layers": {"2.01": {"android": {"file": "capa-2.01-android.pck", "size": 1996660, "md5": "cbe83ca6b635b2e9e878495da9ec8aed"},"windows": {"file": "capa-2.01-windows.pck", "size": 1996660, "md5": "cbe83ca6b635b2e9e878495da9ec8aed"}}}
+  "notes": "Clima: rayo que aturde (y el agua lo conduce), lluvia ácida, sol abrasador, ventisca que congela, Tierras venenosas y eventos del Vacío; inmunidades por conjunto de armadura",
+  "layers": {"2.02": {"android": {"file": "capa-2.02-android.pck", "size": 2028964, "md5": "8d6e3654a395d795bcb6f347652d1405"},"windows": {"file": "capa-2.02-windows.pck", "size": 2028964, "md5": "8d6e3654a395d795bcb6f347652d1405"}}}
 }
