@@ -1,7 +1,7 @@
 {
-  "latest": "0.953",
+  "latest": "0.96",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.95.3: el menú principal se compacta para que todo quepa (Salir ya no se corta)",
-  "layers": {"0.953": {"android": {"file": "capa-0.953-android.pck", "size": 1971952, "md5": "84ed1ac632ca77097c9caa08748a7836"},"windows": {"file": "capa-0.953-windows.pck", "size": 1971952, "md5": "84ed1ac632ca77097c9caa08748a7836"}}}
+  "notes": "0.96: pociones automáticas por emergencia, perfiles gráficos Poco F8 Ultra y PC (con detección), menús que caben en cualquier pantalla, 24 logros y estadísticas",
+  "layers": {"0.96": {"android": {"file": "capa-0.96-android.pck", "size": 1980116, "md5": "1ed36931aef959b8c14dbfc68b2955aa"},"windows": {"file": "capa-0.96-windows.pck", "size": 1980116, "md5": "1ed36931aef959b8c14dbfc68b2955aa"}}}
 }
