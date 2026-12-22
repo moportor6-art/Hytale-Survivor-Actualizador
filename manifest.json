@@ -1,7 +1,7 @@
 {
-  "latest": "2.06",
+  "latest": "2.07",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Caja de captura y morral: animales salvajes por zona que se capturan como mascotas y monturas",
-  "layers": {"2.06": {"android": {"file": "capa-2.06-android.pck", "size": 2088168, "md5": "e2f60a748e4c0a3d46b3385233410450"},"windows": {"file": "capa-2.06-windows.pck", "size": 2088168, "md5": "e2f60a748e4c0a3d46b3385233410450"}}}
+  "notes": "Modo pacífico: sin monstruos ni tiempo para picar, talar, pescar, capturar y bajar a la mina",
+  "layers": {"2.07": {"android": {"file": "capa-2.07-android.pck", "size": 2135204, "md5": "47924079954b26a3210dd635b39692da"},"windows": {"file": "capa-2.07-windows.pck", "size": 2135204, "md5": "47924079954b26a3210dd635b39692da"}}}
 }
