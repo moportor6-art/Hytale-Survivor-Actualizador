@@ -1,7 +1,7 @@
 {
-  "latest": "0.932",
+  "latest": "0.951",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "0.93.2: raspador, tijeras, martillo, taladro, gancho, catalejo, durabilidad y kits de reparación, jefes que rompen el entorno, cráteres con capas y arreglo de la mesa de trabajo",
-  "layers": {"0.932": {"android": {"file": "capa-0.932-android.pck", "size": 1948280, "md5": "7e9ce5a86434813d2708250e23e78869"},"windows": {"file": "capa-0.932-windows.pck", "size": 1948280, "md5": "7e9ce5a86434813d2708250e23e78869"}}}
+  "notes": "0.95.1: raspador, tijeras, martillo, taladro, gancho, catalejo, durabilidad y kits de reparación, jefes que rompen el entorno, cráteres con capas y arreglo de la mesa de trabajo",
+  "layers": {"0.951": {"android": {"file": "capa-0.951-android.pck", "size": 1948280, "md5": "7e9ce5a86434813d2708250e23e78869"},"windows": {"file": "capa-0.951-windows.pck", "size": 1948280, "md5": "7e9ce5a86434813d2708250e23e78869"}}}
 }
