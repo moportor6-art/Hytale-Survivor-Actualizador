@@ -1,7 +1,7 @@
 {
-  "latest": "1.97",
-  "app_min": "0.91",
-  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Armas más visibles (escala original + ajuste de tamaño), estelas de golpe y Signatures con la secuencia original de Hytale en todas las clases",
-  "layers": {"1.97": {"android": {"file": "capa-1.97-android.pck", "size": 2287820, "md5": "37e46cd418d514c1bf2efd42a978c47f"},"windows": {"file": "capa-1.97-windows.pck", "size": 2287820, "md5": "37e46cd418d514c1bf2efd42a978c47f"}}}
+  "latest": "0.92",
+  "app_min": "0.92",
+  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.92.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.92.zip"},
+  "notes": "APK/EXE 0.92: los 5 mods vienen incluidos en el juego (con sus créditos). Incluye todo lo de la capa 1.97",
+  "layers": {}
 }
