@@ -1,7 +1,7 @@
 {
-  "latest": "1.8",
+  "latest": "1.81",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Mazmorras por salas: Cripta maldita y Mazmorra goblin, con puertas que se cierran, emboscadas, cofres y jefe final.",
-  "layers": {"1.8": {"android": {"file": "capa-1.8-android.pck", "size": 2146284, "md5": "d9635945a713c588cd5f4854ffa1d928"},"windows": {"file": "capa-1.8-windows.pck", "size": 2146284, "md5": "d9635945a713c588cd5f4854ffa1d928"}}}
+  "notes": "Física de pelo: colas, trenzas y mechones largos se mueven al correr, girar, frenar y saltar",
+  "layers": {"1.81": {"android": {"file": "capa-1.81-android.pck", "size": 2149712, "md5": "302fdca8edf9eda07048cde76cc90a4b"},"windows": {"file": "capa-1.81-windows.pck", "size": 2149712, "md5": "302fdca8edf9eda07048cde76cc90a4b"}}}
 }
