@@ -1,7 +1,7 @@
 {
-  "latest": "2.15",
+  "latest": "2.16",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Mi build para auto-aprender, reciclaje al mejorar, bancos automáticos y trampa de caza automática",
-  "layers": {"2.15": {"android": {"file": "capa-2.15-android.pck", "size": 2220248, "md5": "dd47064ee52b4006cca0e7ce702d0faf"},"windows": {"file": "capa-2.15-windows.pck", "size": 2220248, "md5": "dd47064ee52b4006cca0e7ce702d0faf"}}}
+  "notes": "Misiones diarias y semanales con premios, panel Misiones y cobro automático",
+  "layers": {"2.16": {"android": {"file": "capa-2.16-android.pck", "size": 2232632, "md5": "1b38badfc56be5b2518a7f2021590906"},"windows": {"file": "capa-2.16-windows.pck", "size": 2232632, "md5": "1b38badfc56be5b2518a7f2021590906"}}}
 }
