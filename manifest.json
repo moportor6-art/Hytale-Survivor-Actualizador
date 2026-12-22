@@ -1,7 +1,7 @@
 {
-  "latest": "2.03",
+  "latest": "2.04",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Comida con sus efectos reales, maná para bastones/varitas/grimorios y pociones de transformación",
-  "layers": {"2.03": {"android": {"file": "capa-2.03-android.pck", "size": 2035204, "md5": "11f0b7180f985420d9cc50002e665cab"},"windows": {"file": "capa-2.03-windows.pck", "size": 2035204, "md5": "11f0b7180f985420d9cc50002e665cab"}}}
+  "notes": "Pesca: trampa de pesca y los 30 peces del juego en estanques, oasis, lagos helados y lava",
+  "layers": {"2.04": {"android": {"file": "capa-2.04-android.pck", "size": 2058848, "md5": "82a93b592834c2b7758e0d4fcf8b9838"},"windows": {"file": "capa-2.04-windows.pck", "size": 2058848, "md5": "82a93b592834c2b7758e0d4fcf8b9838"}}}
 }
