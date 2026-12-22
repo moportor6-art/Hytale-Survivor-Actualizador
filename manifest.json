@@ -1,7 +1,7 @@
 {
-  "latest": "0.971",
+  "latest": "0.972",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Reutiliza enemigos y proyectiles: menos tirones cuando aparecen muchos enemigos.",
-  "layers": {"0.971": {"android": {"file": "capa-0.971-android.pck", "size": 2004040, "md5": "79a91d3003ccf6fa9360e44bb8f43cb0"},"windows": {"file": "capa-0.971-windows.pck", "size": 2004040, "md5": "79a91d3003ccf6fa9360e44bb8f43cb0"}}}
+  "notes": "Desgaste de armas: cada arma tiene su durabilidad original; rota hace menos daño. Los kits de reparación arreglan armas y herramientas.",
+  "layers": {"0.972": {"android": {"file": "capa-0.972-android.pck", "size": 2006152, "md5": "067d60dea4712e00897b2876986afc85"},"windows": {"file": "capa-0.972-windows.pck", "size": 2006152, "md5": "067d60dea4712e00897b2876986afc85"}}}
 }
