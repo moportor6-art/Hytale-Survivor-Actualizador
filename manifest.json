@@ -1,7 +1,7 @@
 {
-  "latest": "1.3",
+  "latest": "1.4",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "7 clases nuevas: Lancero, Caballero de espadón, Paladín de maza, Ballestero, Brujo de varitas, Tribal y Pistolero goblin (con lanzallamas).",
-  "layers": {"1.3": {"android": {"file": "capa-1.3-android.pck", "size": 2057724, "md5": "95d1611a91b531ff4c65f5beefabe9f1"},"windows": {"file": "capa-1.3-windows.pck", "size": 2057724, "md5": "95d1611a91b531ff4c65f5beefabe9f1"}}}
+  "notes": "Climas originales por zona (lluvia, tormentas con rayos, tormenta de arena, ventisca, ceniza, auroras) y la Luna de sangre.",
+  "layers": {"1.4": {"android": {"file": "capa-1.4-android.pck", "size": 2066484, "md5": "c893876645971b758385992c3a448428"},"windows": {"file": "capa-1.4-windows.pck", "size": 2066484, "md5": "c893876645971b758385992c3a448428"}}}
 }
