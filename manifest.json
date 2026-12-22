@@ -1,7 +1,7 @@
 {
-  "latest": "2.12",
+  "latest": "2.13",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Crafteo con recetas reales: 9 bancos del juego, 262 recetas (tablones, ladrillos, bloques, comida, pociones)",
-  "layers": {"2.12": {"android": {"file": "capa-2.12-android.pck", "size": 2181292, "md5": "861992648d73704ae2ace1c4a3296827"},"windows": {"file": "capa-2.12-windows.pck", "size": 2181292, "md5": "861992648d73704ae2ace1c4a3296827"}}}
+  "notes": "Almacén compartido: lo recogido se guarda durante la partida; Mesa de trabajo desde la pausa en modo Pacífico",
+  "layers": {"2.13": {"android": {"file": "capa-2.13-android.pck", "size": 2182476, "md5": "414a0c60719cb56eb1970b73d817db1e"},"windows": {"file": "capa-2.13-windows.pck", "size": 2182476, "md5": "414a0c60719cb56eb1970b73d817db1e"}}}
 }
