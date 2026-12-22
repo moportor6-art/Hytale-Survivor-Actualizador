@@ -1,7 +1,7 @@
 {
-  "latest": "0.972",
+  "latest": "1.0",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Desgaste de armas: cada arma tiene su durabilidad original; rota hace menos daño. Los kits de reparación arreglan armas y herramientas.",
-  "layers": {"0.972": {"android": {"file": "capa-0.972-android.pck", "size": 2006152, "md5": "067d60dea4712e00897b2876986afc85"},"windows": {"file": "capa-0.972-windows.pck", "size": 2006152, "md5": "067d60dea4712e00897b2876986afc85"}}}
+  "notes": "Versión 1.0: final del modo Survivor, copia de seguridad del progreso (Ajustes), los proyectiles ya no atraviesan enemigos con tirones y menú más limpio.",
+  "layers": {"1.0": {"android": {"file": "capa-1.0-android.pck", "size": 2011548, "md5": "049f581e09305366de18d9b4bc53d516"},"windows": {"file": "capa-1.0-windows.pck", "size": 2011548, "md5": "049f581e09305366de18d9b4bc53d516"}}}
 }
