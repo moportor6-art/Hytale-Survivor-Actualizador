@@ -1,7 +1,7 @@
 {
-  "latest": "1.01",
+  "latest": "1.11",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Audio: vuelve la música de día de cada zona, música de jefe e invasión, y sonidos nuevos (daño, pociones, comida, ataques enemigos, lobos, mesa de trabajo).",
-  "layers": {"1.01": {"android": {"file": "capa-1.01-android.pck", "size": 2016856, "md5": "35b5294ca08be47a6598e0eac2482e32"},"windows": {"file": "capa-1.01-windows.pck", "size": 2016856, "md5": "35b5294ca08be47a6598e0eac2482e32"}}}
+  "notes": "26 enemigos nuevos del juego original (4 de ellos a distancia por zona) y un mini-jefe nuevo por zona al minuto 16.",
+  "layers": {"1.11": {"android": {"file": "capa-1.11-android.pck", "size": 2029192, "md5": "6733e31cd4fb9aa2a61517856da223d5"},"windows": {"file": "capa-1.11-windows.pck", "size": 2029192, "md5": "6733e31cd4fb9aa2a61517856da223d5"}}}
 }
