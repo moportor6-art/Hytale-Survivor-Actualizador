@@ -1,7 +1,7 @@
 {
-  "latest": "2.13",
+  "latest": "2.14",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Almacén compartido: lo recogido se guarda durante la partida; Mesa de trabajo desde la pausa en modo Pacífico",
-  "layers": {"2.13": {"android": {"file": "capa-2.13-android.pck", "size": 2182476, "md5": "414a0c60719cb56eb1970b73d817db1e"},"windows": {"file": "capa-2.13-windows.pck", "size": 2182476, "md5": "414a0c60719cb56eb1970b73d817db1e"}}}
+  "notes": "Automatización: reparar, fabricar lo marcado como Mantener, huerto y granja solos, mejorar equipo (opcional)",
+  "layers": {"2.14": {"android": {"file": "capa-2.14-android.pck", "size": 2214340, "md5": "558e18035445757646a9aeb1e908f1a6"},"windows": {"file": "capa-2.14-windows.pck", "size": 2214340, "md5": "558e18035445757646a9aeb1e908f1a6"}}}
 }
