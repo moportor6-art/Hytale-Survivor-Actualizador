@@ -1,7 +1,7 @@
 {
-  "latest": "1.7",
+  "latest": "1.8",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Modo aventura (zonas 1→4 seguidas con cinemáticas) y modo infinito (oleadas sin final con tienda).",
-  "layers": {"1.7": {"android": {"file": "capa-1.7-android.pck", "size": 2134148, "md5": "f456d24c05877e338d45f93344aaccc9"},"windows": {"file": "capa-1.7-windows.pck", "size": 2134148, "md5": "f456d24c05877e338d45f93344aaccc9"}}}
+  "notes": "Mazmorras por salas: Cripta maldita y Mazmorra goblin, con puertas que se cierran, emboscadas, cofres y jefe final.",
+  "layers": {"1.8": {"android": {"file": "capa-1.8-android.pck", "size": 2146284, "md5": "d9635945a713c588cd5f4854ffa1d928"},"windows": {"file": "capa-1.8-windows.pck", "size": 2146284, "md5": "d9635945a713c588cd5f4854ffa1d928"}}}
 }
