@@ -1,7 +1,7 @@
 {
-  "latest": "1.96",
+  "latest": "1.97",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Mods: armas con sus propias partículas y animaciones, movimientos especiales de las reliquias, partículas de los jefes de mods y mascotas de jefe de Endgame",
-  "layers": {"1.96": {"android": {"file": "capa-1.96-android.pck", "size": 2272016, "md5": "f800bc7440af7121689935facda4ba1a"},"windows": {"file": "capa-1.96-windows.pck", "size": 2272016, "md5": "f800bc7440af7121689935facda4ba1a"}}}
+  "notes": "Armas más visibles (escala original + ajuste de tamaño), estelas de golpe y Signatures con la secuencia original de Hytale en todas las clases",
+  "layers": {"1.97": {"android": {"file": "capa-1.97-android.pck", "size": 2287820, "md5": "37e46cd418d514c1bf2efd42a978c47f"},"windows": {"file": "capa-1.97-windows.pck", "size": 2287820, "md5": "37e46cd418d514c1bf2efd42a978c47f"}}}
 }
