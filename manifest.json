@@ -1,7 +1,7 @@
 {
-  "latest": "1.94",
+  "latest": "1.95",
   "app_min": "0.91",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.91.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.91.zip"},
-  "notes": "Gráficos: aurora boreal, sombras de nubes en el suelo y vegetación que se mece con el viento (con el aspecto del Hytale original)",
-  "layers": {"1.94": {"android": {"file": "capa-1.94-android.pck", "size": 2238208, "md5": "f5276c66fe6c1b15524900ccd72a99d9"},"windows": {"file": "capa-1.94-windows.pck", "size": 2238208, "md5": "f5276c66fe6c1b15524900ccd72a99d9"}}}
+  "notes": "Perfil de PC: estanques, oasis, lagos helados y lava con reflejos, oleaje y las texturas originales",
+  "layers": {"1.95": {"android": {"file": "capa-1.95-android.pck", "size": 2250248, "md5": "63b575b869ba6e082d4cf3b7db1bbb1d"},"windows": {"file": "capa-1.95-windows.pck", "size": 2250248, "md5": "63b575b869ba6e082d4cf3b7db1bbb1d"}}}
 }
