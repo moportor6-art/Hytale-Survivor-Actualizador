@@ -1,22 +1,22 @@
 {
-  "latest": "2.28",
+  "latest": "2.29",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Rocas macizas que se escalan, nenúfares sobre el agua y ya no se pican al empujar",
+  "notes": "Muchos más FPS con hordas, antorchas automáticas de noche, 15 paisajes nuevos y clases con menos daño",
   "layers": {
-    "2.28": {
+    "2.29": {
       "android": {
-        "file": "capa-2.28-android.pck",
-        "size": 2354696,
-        "md5": "5b6a78d223918174ad9783aca14faf38"
+        "file": "capa-2.29-android.pck",
+        "size": 2380188,
+        "md5": "5946249339abbe2212b3fd3b0b6e7588"
       },
       "windows": {
-        "file": "capa-2.28-windows.pck",
-        "size": 2354696,
-        "md5": "5b6a78d223918174ad9783aca14faf38"
+        "file": "capa-2.29-windows.pck",
+        "size": 2380188,
+        "md5": "5946249339abbe2212b3fd3b0b6e7588"
       }
     }
   }
