@@ -1,7 +1,7 @@
 {
-  "latest": "2.22",
+  "latest": "2.23",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Mundo: mina, mazmorras, lab y templo como lugares; pueblo kweebec; Zona 5 Tierras celestes con cielos de Skylands",
-  "layers": {"2.22": {"android": {"file": "capa-2.22-android.pck", "size": 2304176, "md5": "93cd70e8d685174f8ec60c77d6de64c9"},"windows": {"file": "capa-2.22-windows.pck", "size": 2304176, "md5": "93cd70e8d685174f8ec60c77d6de64c9"}}}
+  "notes": "Temblor de cámara original en cada Signature y techos que se ocultan al entrar",
+  "layers": {"2.23": {"android": {"file": "capa-2.23-android.pck", "size": 2313384, "md5": "22b2172b707eae9fdf51a73f73f14547"},"windows": {"file": "capa-2.23-windows.pck", "size": 2313384, "md5": "22b2172b707eae9fdf51a73f73f14547"}}}
 }
