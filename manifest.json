@@ -1,22 +1,22 @@
 {
-  "latest": "2.26",
+  "latest": "2.27",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Las actualizaciones tienen una segunda ruta si tu red bloquea la primera, y el aviso de error ya se ve",
+  "notes": "Planeador en su propio botón y montículos para saltar y trepar agarrándote al borde",
   "layers": {
-    "2.26": {
+    "2.27": {
       "android": {
-        "file": "capa-2.26-android.pck",
-        "size": 2318712,
-        "md5": "e55d62bb93ada85cc214027d650d64a3"
+        "file": "capa-2.27-android.pck",
+        "size": 2342428,
+        "md5": "9735eca0073bdefd34ffdcb8d0161023"
       },
       "windows": {
-        "file": "capa-2.26-windows.pck",
-        "size": 2318712,
-        "md5": "e55d62bb93ada85cc214027d650d64a3"
+        "file": "capa-2.27-windows.pck",
+        "size": 2342428,
+        "md5": "9735eca0073bdefd34ffdcb8d0161023"
       }
     }
   }
