@@ -1,22 +1,22 @@
 {
-  "latest": "2.33",
+  "latest": "2.34",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Menos tirones: criaturas listas desde la carga, cráteres y gemas mucho más ligeros, y calidad que baja sola si caen los FPS (Ajustes, Rendimiento)",
+  "notes": "24 amuletos: objetos raros de jefes, ruinas y eventos que cambian la partida, con seis parejas que se potencian",
   "layers": {
-    "2.33": {
+    "2.34": {
       "android": {
-        "file": "capa-2.33-android.pck",
-        "size": 2408608,
-        "md5": "a8350853be018bf1d21dbd9c7d8ff8c7"
+        "file": "capa-2.34-android.pck",
+        "size": 2422796,
+        "md5": "13362a12cfd527c56f5d118094ba8146"
       },
       "windows": {
-        "file": "capa-2.33-windows.pck",
-        "size": 2408608,
-        "md5": "a8350853be018bf1d21dbd9c7d8ff8c7"
+        "file": "capa-2.34-windows.pck",
+        "size": 2422796,
+        "md5": "13362a12cfd527c56f5d118094ba8146"
       }
     }
   }
