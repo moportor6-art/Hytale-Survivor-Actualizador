@@ -1,22 +1,22 @@
 {
-  "latest": "2.34",
+  "latest": "2.35",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "24 amuletos: objetos raros de jefes, ruinas y eventos que cambian la partida, con seis parejas que se potencian",
+  "notes": "Mazmorras con relieve: gradas, pilares, estrados y galerías que se trepan, braseros encendidos y antorchas automáticas bajo tierra",
   "layers": {
-    "2.34": {
+    "2.35": {
       "android": {
-        "file": "capa-2.34-android.pck",
-        "size": 2422796,
-        "md5": "13362a12cfd527c56f5d118094ba8146"
+        "file": "capa-2.35-android.pck",
+        "size": 2436824,
+        "md5": "66ac89ab6d470b837b51998dc103715e"
       },
       "windows": {
-        "file": "capa-2.34-windows.pck",
-        "size": 2422796,
-        "md5": "13362a12cfd527c56f5d118094ba8146"
+        "file": "capa-2.35-windows.pck",
+        "size": 2436824,
+        "md5": "66ac89ab6d470b837b51998dc103715e"
       }
     }
   }
