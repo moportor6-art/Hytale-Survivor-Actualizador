@@ -1,22 +1,22 @@
 {
-  "latest": "2.30",
+  "latest": "2.31",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Dificultad a elegir (de Paseo a Pesadilla) y enemigos que aprietan más con el tiempo",
+  "notes": "Ruinas explorables: cuatro tipos, con guardianes y cofre del tesoro. Míralas en el minimapa",
   "layers": {
-    "2.30": {
+    "2.31": {
       "android": {
-        "file": "capa-2.30-android.pck",
-        "size": 2383048,
-        "md5": "66bf4619c7ed3a5c453b452303a2642d"
+        "file": "capa-2.31-android.pck",
+        "size": 2391532,
+        "md5": "6b354af18afd41dd1178836bae14dc02"
       },
       "windows": {
-        "file": "capa-2.30-windows.pck",
-        "size": 2383048,
-        "md5": "66bf4619c7ed3a5c453b452303a2642d"
+        "file": "capa-2.31-windows.pck",
+        "size": 2391532,
+        "md5": "6b354af18afd41dd1178836bae14dc02"
       }
     }
   }
