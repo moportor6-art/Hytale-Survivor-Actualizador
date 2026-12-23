@@ -1,7 +1,7 @@
 {
-  "latest": "2.20",
+  "latest": "2.21",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Modo Mundo (3.4 etapa 1): las 4 zonas unidas por portales, día/noche continuo, más monstruos de noche",
-  "layers": {"2.20": {"android": {"file": "capa-2.20-android.pck", "size": 2289992, "md5": "f4d7abba1c23e6d92cc38c4079949eba"},"windows": {"file": "capa-2.20-windows.pck", "size": 2289992, "md5": "f4d7abba1c23e6d92cc38c4079949eba"}}}
+  "notes": "Modo Mundo sin pantalla de carga: la zona vecina se arma al acercarte al portal; zonas más grandes",
+  "layers": {"2.21": {"android": {"file": "capa-2.21-android.pck", "size": 2292584, "md5": "6a1b1ad46065b57d5bb46fab3adbc3e7"},"windows": {"file": "capa-2.21-windows.pck", "size": 2292584, "md5": "6a1b1ad46065b57d5bb46fab3adbc3e7"}}}
 }
