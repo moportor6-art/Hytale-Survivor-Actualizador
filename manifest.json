@@ -1,7 +1,7 @@
 {
-  "latest": "2.21",
+  "latest": "2.22",
   "app_min": "0.93",
   "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Modo Mundo sin pantalla de carga: la zona vecina se arma al acercarte al portal; zonas más grandes",
-  "layers": {"2.21": {"android": {"file": "capa-2.21-android.pck", "size": 2292584, "md5": "6a1b1ad46065b57d5bb46fab3adbc3e7"},"windows": {"file": "capa-2.21-windows.pck", "size": 2292584, "md5": "6a1b1ad46065b57d5bb46fab3adbc3e7"}}}
+  "notes": "Mundo: mina, mazmorras, lab y templo como lugares; pueblo kweebec; Zona 5 Tierras celestes con cielos de Skylands",
+  "layers": {"2.22": {"android": {"file": "capa-2.22-android.pck", "size": 2304176, "md5": "93cd70e8d685174f8ec60c77d6de64c9"},"windows": {"file": "capa-2.22-windows.pck", "size": 2304176, "md5": "93cd70e8d685174f8ec60c77d6de64c9"}}}
 }
