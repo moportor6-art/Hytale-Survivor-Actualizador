@@ -1,7 +1,23 @@
 {
-  "latest": "2.23",
+  "latest": "2.24",
   "app_min": "0.93",
-  "app_url": {"android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk", "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"},
-  "notes": "Temblor de cámara original en cada Signature y techos que se ocultan al entrar",
-  "layers": {"2.23": {"android": {"file": "capa-2.23-android.pck", "size": 2313384, "md5": "22b2172b707eae9fdf51a73f73f14547"},"windows": {"file": "capa-2.23-windows.pck", "size": 2313384, "md5": "22b2172b707eae9fdf51a73f73f14547"}}}
+  "app_url": {
+    "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
+    "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
+  },
+  "notes": "Ajustes ordenados por secciones: rendimiento y FPS, gráficos, audio, cámara, controles y más",
+  "layers": {
+    "2.24": {
+      "android": {
+        "file": "capa-2.24-android.pck",
+        "size": 2317688,
+        "md5": "c588769d12f67e6ce1fc69c4f4298d41"
+      },
+      "windows": {
+        "file": "capa-2.24-windows.pck",
+        "size": 2317688,
+        "md5": "c588769d12f67e6ce1fc69c4f4298d41"
+      }
+    }
+  }
 }
