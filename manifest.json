@@ -1,22 +1,22 @@
 {
-  "latest": "2.27",
+  "latest": "2.28",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Planeador en su propio botón y montículos para saltar y trepar agarrándote al borde",
+  "notes": "Rocas macizas que se escalan, nenúfares sobre el agua y ya no se pican al empujar",
   "layers": {
-    "2.27": {
+    "2.28": {
       "android": {
-        "file": "capa-2.27-android.pck",
-        "size": 2342428,
-        "md5": "9735eca0073bdefd34ffdcb8d0161023"
+        "file": "capa-2.28-android.pck",
+        "size": 2354696,
+        "md5": "5b6a78d223918174ad9783aca14faf38"
       },
       "windows": {
-        "file": "capa-2.27-windows.pck",
-        "size": 2342428,
-        "md5": "9735eca0073bdefd34ffdcb8d0161023"
+        "file": "capa-2.28-windows.pck",
+        "size": 2354696,
+        "md5": "5b6a78d223918174ad9783aca14faf38"
       }
     }
   }
