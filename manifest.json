@@ -1,22 +1,22 @@
 {
-  "latest": "2.29",
+  "latest": "2.30",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Muchos más FPS con hordas, antorchas automáticas de noche, 15 paisajes nuevos y clases con menos daño",
+  "notes": "Dificultad a elegir (de Paseo a Pesadilla) y enemigos que aprietan más con el tiempo",
   "layers": {
-    "2.29": {
+    "2.30": {
       "android": {
-        "file": "capa-2.29-android.pck",
-        "size": 2380188,
-        "md5": "5946249339abbe2212b3fd3b0b6e7588"
+        "file": "capa-2.30-android.pck",
+        "size": 2383048,
+        "md5": "66bf4619c7ed3a5c453b452303a2642d"
       },
       "windows": {
-        "file": "capa-2.29-windows.pck",
-        "size": 2380188,
-        "md5": "5946249339abbe2212b3fd3b0b6e7588"
+        "file": "capa-2.30-windows.pck",
+        "size": 2383048,
+        "md5": "66bf4619c7ed3a5c453b452303a2642d"
       }
     }
   }
