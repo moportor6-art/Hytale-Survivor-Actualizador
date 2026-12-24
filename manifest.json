@@ -1,22 +1,22 @@
 {
-  "latest": "2.38",
+  "latest": "2.39",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Once pasivas nuevas, siete hechizos para los magos, iconos con lógica y todos los efectos del juego de vuelta: explosiones, fuego, tajos, hielo y rayos",
+  "notes": "Los 410 efectos originales de Hytale, el clima que no se veía y el Templo olvidado construido de verdad",
   "layers": {
-    "2.38": {
+    "2.39": {
       "android": {
-        "file": "capa-2.38-android.pck",
-        "size": 2700548,
-        "md5": "1c3324263b541bc9709b74db6c61f81a"
+        "file": "capa-2.39-android.pck",
+        "size": 2851552,
+        "md5": "1a91ad2d1701d466811ed697f4ee5217"
       },
       "windows": {
-        "file": "capa-2.38-windows.pck",
-        "size": 2700548,
-        "md5": "1c3324263b541bc9709b74db6c61f81a"
+        "file": "capa-2.39-windows.pck",
+        "size": 2851552,
+        "md5": "1a91ad2d1701d466811ed697f4ee5217"
       }
     }
   }
