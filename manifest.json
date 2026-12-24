@@ -1,22 +1,22 @@
 {
-  "latest": "2.36",
+  "latest": "2.37",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Diez bestias legendarias que merodean por las zonas, trofeos que mejoran a tu personaje para siempre y tres contratos de caza al día",
+  "notes": "Antorchas automáticas con madera, cuatro de reserva cada noche y mucha más luz. Notas del parche en cada actualización",
   "layers": {
-    "2.36": {
+    "2.37": {
       "android": {
-        "file": "capa-2.36-android.pck",
-        "size": 2446920,
-        "md5": "07eda7fa01875e3f109f28d8b5a91d24"
+        "file": "capa-2.37-android.pck",
+        "size": 2499552,
+        "md5": "3bc7fd50095a2d1d3b783146c44825f8"
       },
       "windows": {
-        "file": "capa-2.36-windows.pck",
-        "size": 2446920,
-        "md5": "07eda7fa01875e3f109f28d8b5a91d24"
+        "file": "capa-2.37-windows.pck",
+        "size": 2499552,
+        "md5": "3bc7fd50095a2d1d3b783146c44825f8"
       }
     }
   }
