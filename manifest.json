@@ -1,22 +1,22 @@
 {
-  "latest": "2.37",
+  "latest": "2.38",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Antorchas automáticas con madera, cuatro de reserva cada noche y mucha más luz. Notas del parche en cada actualización",
+  "notes": "Once pasivas nuevas, siete hechizos para los magos, iconos con lógica y todos los efectos del juego de vuelta: explosiones, fuego, tajos, hielo y rayos",
   "layers": {
-    "2.37": {
+    "2.38": {
       "android": {
-        "file": "capa-2.37-android.pck",
-        "size": 2499552,
-        "md5": "3bc7fd50095a2d1d3b783146c44825f8"
+        "file": "capa-2.38-android.pck",
+        "size": 2700548,
+        "md5": "1c3324263b541bc9709b74db6c61f81a"
       },
       "windows": {
-        "file": "capa-2.37-windows.pck",
-        "size": 2499552,
-        "md5": "3bc7fd50095a2d1d3b783146c44825f8"
+        "file": "capa-2.38-windows.pck",
+        "size": 2700548,
+        "md5": "1c3324263b541bc9709b74db6c61f81a"
       }
     }
   }
