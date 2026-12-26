@@ -1,22 +1,22 @@
 {
-  "latest": "2.39",
+  "latest": "2.4",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Los 410 efectos originales de Hytale, el clima que no se veía y el Templo olvidado construido de verdad",
+  "notes": "Barras de vida para jefes, bestias legendarias, campeones y élites",
   "layers": {
-    "2.39": {
+    "2.4": {
       "android": {
-        "file": "capa-2.39-android.pck",
-        "size": 2851552,
-        "md5": "1a91ad2d1701d466811ed697f4ee5217"
+        "file": "capa-2.4-android.pck",
+        "size": 2858912,
+        "md5": "7a5f6880de61456fd0f8167075f96d8d"
       },
       "windows": {
-        "file": "capa-2.39-windows.pck",
-        "size": 2851552,
-        "md5": "1a91ad2d1701d466811ed697f4ee5217"
+        "file": "capa-2.4-windows.pck",
+        "size": 2858912,
+        "md5": "7a5f6880de61456fd0f8167075f96d8d"
       }
     }
   }
