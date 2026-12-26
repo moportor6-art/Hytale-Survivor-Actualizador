@@ -1,22 +1,22 @@
 {
-  "latest": "2.44",
+  "latest": "2.45",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Equilibrio: menos botín y jefes que pegan de verdad",
+  "notes": "Pantalla vertical, horizontal o automática, HUD y cámara por orientación",
   "layers": {
-    "2.44": {
+    "2.45": {
       "android": {
-        "file": "capa-2.44-android.pck",
-        "size": 2882404,
-        "md5": "28460c396560b1a2c318ad595b075f70"
+        "file": "capa-2.45-android.pck",
+        "size": 2909680,
+        "md5": "605c81c36dfb9e92be09291a37d61754"
       },
       "windows": {
-        "file": "capa-2.44-windows.pck",
-        "size": 2882404,
-        "md5": "28460c396560b1a2c318ad595b075f70"
+        "file": "capa-2.45-windows.pck",
+        "size": 2909680,
+        "md5": "605c81c36dfb9e92be09291a37d61754"
       }
     }
   }
