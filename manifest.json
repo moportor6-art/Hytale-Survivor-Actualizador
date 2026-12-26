@@ -1,22 +1,22 @@
 {
-  "latest": "2.4",
+  "latest": "2.41",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Barras de vida para jefes, bestias legendarias, campeones y élites",
+  "notes": "Rendimiento: menos caídas de FPS y cristales de 20 segundos",
   "layers": {
-    "2.4": {
+    "2.41": {
       "android": {
-        "file": "capa-2.4-android.pck",
-        "size": 2858912,
-        "md5": "7a5f6880de61456fd0f8167075f96d8d"
+        "file": "capa-2.41-android.pck",
+        "size": 2863936,
+        "md5": "7168886c0599bf4cb65bf7c125ea055a"
       },
       "windows": {
-        "file": "capa-2.4-windows.pck",
-        "size": 2858912,
-        "md5": "7a5f6880de61456fd0f8167075f96d8d"
+        "file": "capa-2.41-windows.pck",
+        "size": 2863936,
+        "md5": "7168886c0599bf4cb65bf7c125ea055a"
       }
     }
   }
