@@ -1,22 +1,22 @@
 {
-  "latest": "2.43",
+  "latest": "2.44",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Habilidades automáticas, botón de armadura y menos trabajo para la gráfica",
+  "notes": "Equilibrio: menos botín y jefes que pegan de verdad",
   "layers": {
-    "2.43": {
+    "2.44": {
       "android": {
-        "file": "capa-2.43-android.pck",
-        "size": 2877412,
-        "md5": "e70d7d704a4cf406d98a77326d427de3"
+        "file": "capa-2.44-android.pck",
+        "size": 2882404,
+        "md5": "28460c396560b1a2c318ad595b075f70"
       },
       "windows": {
-        "file": "capa-2.43-windows.pck",
-        "size": 2877412,
-        "md5": "e70d7d704a4cf406d98a77326d427de3"
+        "file": "capa-2.44-windows.pck",
+        "size": 2882404,
+        "md5": "28460c396560b1a2c318ad595b075f70"
       }
     }
   }
