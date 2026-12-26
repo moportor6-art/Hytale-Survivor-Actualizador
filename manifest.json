@@ -1,22 +1,22 @@
 {
-  "latest": "2.46",
+  "latest": "2.47",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Repaso del vertical: pantalla de carga nueva, notas, mapa, cinemáticas y árboles",
+  "notes": "HUD a tu gusto: forma, giro y ocultar cada pieza",
   "layers": {
-    "2.46": {
+    "2.47": {
       "android": {
-        "file": "capa-2.46-android.pck",
-        "size": 2918164,
-        "md5": "61b9507f5e11bac8de9d84d945a8c487"
+        "file": "capa-2.47-android.pck",
+        "size": 2934804,
+        "md5": "bebb06bde21718bfea8d24122af8f6e3"
       },
       "windows": {
-        "file": "capa-2.46-windows.pck",
-        "size": 2918164,
-        "md5": "61b9507f5e11bac8de9d84d945a8c487"
+        "file": "capa-2.47-windows.pck",
+        "size": 2934804,
+        "md5": "bebb06bde21718bfea8d24122af8f6e3"
       }
     }
   }
