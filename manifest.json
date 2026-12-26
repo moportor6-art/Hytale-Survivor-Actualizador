@@ -1,22 +1,22 @@
 {
-  "latest": "2.45",
+  "latest": "2.46",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Pantalla vertical, horizontal o automática, HUD y cámara por orientación",
+  "notes": "Repaso del vertical: pantalla de carga nueva, notas, mapa, cinemáticas y árboles",
   "layers": {
-    "2.45": {
+    "2.46": {
       "android": {
-        "file": "capa-2.45-android.pck",
-        "size": 2909680,
-        "md5": "605c81c36dfb9e92be09291a37d61754"
+        "file": "capa-2.46-android.pck",
+        "size": 2918164,
+        "md5": "61b9507f5e11bac8de9d84d945a8c487"
       },
       "windows": {
-        "file": "capa-2.45-windows.pck",
-        "size": 2909680,
-        "md5": "605c81c36dfb9e92be09291a37d61754"
+        "file": "capa-2.46-windows.pck",
+        "size": 2918164,
+        "md5": "61b9507f5e11bac8de9d84d945a8c487"
       }
     }
   }
