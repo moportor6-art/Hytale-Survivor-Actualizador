@@ -1,22 +1,22 @@
 {
-  "latest": "2.42",
+  "latest": "2.43",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Pociones automáticas más listas en las emergencias",
+  "notes": "Habilidades automáticas, botón de armadura y menos trabajo para la gráfica",
   "layers": {
-    "2.42": {
+    "2.43": {
       "android": {
-        "file": "capa-2.42-android.pck",
-        "size": 2866688,
-        "md5": "ad1b191df8fefb13a85830a056cad847"
+        "file": "capa-2.43-android.pck",
+        "size": 2877412,
+        "md5": "e70d7d704a4cf406d98a77326d427de3"
       },
       "windows": {
-        "file": "capa-2.42-windows.pck",
-        "size": 2866688,
-        "md5": "ad1b191df8fefb13a85830a056cad847"
+        "file": "capa-2.43-windows.pck",
+        "size": 2877412,
+        "md5": "e70d7d704a4cf406d98a77326d427de3"
       }
     }
   }
