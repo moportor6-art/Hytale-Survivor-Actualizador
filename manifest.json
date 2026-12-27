@@ -1,22 +1,22 @@
 {
-  "latest": "2.49",
+  "latest": "2.50",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Los pueblos de Orbis: 18 razas, 49 rangos y 4 clases nuevas",
+  "notes": "Caras en los selectores, muñeco que ataca, retos por raza y modo desarrollador",
   "layers": {
-    "2.49": {
+    "2.50": {
       "android": {
-        "file": "capa-2.49-android.pck",
-        "size": 2984604,
-        "md5": "09dd2c45fbd453688718cab99ffd66d9"
+        "file": "capa-2.50-android.pck",
+        "size": 3009184,
+        "md5": "75b9ce966479ea81890566e1d3ef60d5"
       },
       "windows": {
-        "file": "capa-2.49-windows.pck",
-        "size": 2984604,
-        "md5": "09dd2c45fbd453688718cab99ffd66d9"
+        "file": "capa-2.50-windows.pck",
+        "size": 3009184,
+        "md5": "75b9ce966479ea81890566e1d3ef60d5"
       }
     }
   }
