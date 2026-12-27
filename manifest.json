@@ -1,22 +1,22 @@
 {
-  "latest": "2.50",
+  "latest": "2.51",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Caras en los selectores, muñeco que ataca, retos por raza y modo desarrollador",
+  "notes": "Cada libro invoca algo distinto, muertos que se levantan y raza Señor de los muertos",
   "layers": {
-    "2.50": {
+    "2.51": {
       "android": {
-        "file": "capa-2.50-android.pck",
-        "size": 3009184,
-        "md5": "75b9ce966479ea81890566e1d3ef60d5"
+        "file": "capa-2.51-android.pck",
+        "size": 3024004,
+        "md5": "b62e5fd7a1f629a6129f253e12804e6e"
       },
       "windows": {
-        "file": "capa-2.50-windows.pck",
-        "size": 3009184,
-        "md5": "75b9ce966479ea81890566e1d3ef60d5"
+        "file": "capa-2.51-windows.pck",
+        "size": 3024004,
+        "md5": "b62e5fd7a1f629a6129f253e12804e6e"
       }
     }
   }
