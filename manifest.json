@@ -1,22 +1,22 @@
 {
-  "latest": "2.47",
+  "latest": "2.48",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "HUD a tu gusto: forma, giro y ocultar cada pieza",
+  "notes": "HUD vertical de fábrica como Terraria Survivor, toque al botón más cercano",
   "layers": {
-    "2.47": {
+    "2.48": {
       "android": {
-        "file": "capa-2.47-android.pck",
-        "size": 2934804,
-        "md5": "bebb06bde21718bfea8d24122af8f6e3"
+        "file": "capa-2.48-android.pck",
+        "size": 2942388,
+        "md5": "11820f691326487c61c543bfab594952"
       },
       "windows": {
-        "file": "capa-2.47-windows.pck",
-        "size": 2934804,
-        "md5": "bebb06bde21718bfea8d24122af8f6e3"
+        "file": "capa-2.48-windows.pck",
+        "size": 2942388,
+        "md5": "11820f691326487c61c543bfab594952"
       }
     }
   }
