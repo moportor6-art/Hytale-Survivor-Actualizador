@@ -1,22 +1,22 @@
 {
-  "latest": "2.48",
+  "latest": "2.49",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "HUD vertical de fábrica como Terraria Survivor, toque al botón más cercano",
+  "notes": "Los pueblos de Orbis: 18 razas, 49 rangos y 4 clases nuevas",
   "layers": {
-    "2.48": {
+    "2.49": {
       "android": {
-        "file": "capa-2.48-android.pck",
-        "size": 2942388,
-        "md5": "11820f691326487c61c543bfab594952"
+        "file": "capa-2.49-android.pck",
+        "size": 2984604,
+        "md5": "09dd2c45fbd453688718cab99ffd66d9"
       },
       "windows": {
-        "file": "capa-2.48-windows.pck",
-        "size": 2942388,
-        "md5": "11820f691326487c61c543bfab594952"
+        "file": "capa-2.49-windows.pck",
+        "size": 2984604,
+        "md5": "09dd2c45fbd453688718cab99ffd66d9"
       }
     }
   }
