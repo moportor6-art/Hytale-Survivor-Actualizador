@@ -1,22 +1,22 @@
 {
-  "latest": "2.54",
+  "latest": "2.55",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Seis mapas nuevos e invocaciones separadas",
+  "notes": "12 pasivas nuevas: maná para magos y aguante para cuerpo a cuerpo",
   "layers": {
-    "2.54": {
+    "2.55": {
       "android": {
-        "file": "capa-2.54-android.pck",
-        "size": 3206236,
-        "md5": "11e92a00bdcb3a6631340144809fab31"
+        "file": "capa-2.55-android.pck",
+        "size": 3211644,
+        "md5": "c6d9e3bcd6459253da7ce651492f3db9"
       },
       "windows": {
-        "file": "capa-2.54-windows.pck",
-        "size": 3206236,
-        "md5": "11e92a00bdcb3a6631340144809fab31"
+        "file": "capa-2.55-windows.pck",
+        "size": 3211644,
+        "md5": "c6d9e3bcd6459253da7ce651492f3db9"
       }
     }
   }
