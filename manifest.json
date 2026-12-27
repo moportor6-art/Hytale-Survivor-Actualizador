@@ -1,22 +1,22 @@
 {
-  "latest": "2.52",
+  "latest": "2.53",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Nigromante e Invocador optimizados, invocados con tope y libros nivelados",
+  "notes": "Barras pequeñas, sin golpes al aire y botones de desarrollador en Personaje",
   "layers": {
-    "2.52": {
+    "2.53": {
       "android": {
-        "file": "capa-2.52-android.pck",
-        "size": 3029700,
-        "md5": "640c58abe693fbc8d00752d5efbf7ee4"
+        "file": "capa-2.53-android.pck",
+        "size": 3034884,
+        "md5": "29af7a1408a2e78230565a3e9274e7fb"
       },
       "windows": {
-        "file": "capa-2.52-windows.pck",
-        "size": 3029700,
-        "md5": "640c58abe693fbc8d00752d5efbf7ee4"
+        "file": "capa-2.53-windows.pck",
+        "size": 3034884,
+        "md5": "29af7a1408a2e78230565a3e9274e7fb"
       }
     }
   }
