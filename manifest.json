@@ -1,22 +1,22 @@
 {
-  "latest": "2.51",
+  "latest": "2.52",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Cada libro invoca algo distinto, muertos que se levantan y raza Señor de los muertos",
+  "notes": "Nigromante e Invocador optimizados, invocados con tope y libros nivelados",
   "layers": {
-    "2.51": {
+    "2.52": {
       "android": {
-        "file": "capa-2.51-android.pck",
-        "size": 3024004,
-        "md5": "b62e5fd7a1f629a6129f253e12804e6e"
+        "file": "capa-2.52-android.pck",
+        "size": 3029700,
+        "md5": "640c58abe693fbc8d00752d5efbf7ee4"
       },
       "windows": {
-        "file": "capa-2.51-windows.pck",
-        "size": 3024004,
-        "md5": "b62e5fd7a1f629a6129f253e12804e6e"
+        "file": "capa-2.52-windows.pck",
+        "size": 3029700,
+        "md5": "640c58abe693fbc8d00752d5efbf7ee4"
       }
     }
   }
