@@ -1,22 +1,22 @@
 {
-  "latest": "2.55",
+  "latest": "2.56",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "12 pasivas nuevas: maná para magos y aguante para cuerpo a cuerpo",
+  "notes": "Valle de los dinosaurios, animaciones de todos los monstruos, +info y 13 pasivas",
   "layers": {
-    "2.55": {
+    "2.56": {
       "android": {
-        "file": "capa-2.55-android.pck",
-        "size": 3211644,
-        "md5": "c6d9e3bcd6459253da7ce651492f3db9"
+        "file": "capa-2.56-android.pck",
+        "size": 3278256,
+        "md5": "7708747f3a0014f85210c23ffc7e0eb2"
       },
       "windows": {
-        "file": "capa-2.55-windows.pck",
-        "size": 3211644,
-        "md5": "c6d9e3bcd6459253da7ce651492f3db9"
+        "file": "capa-2.56-windows.pck",
+        "size": 3278256,
+        "md5": "7708747f3a0014f85210c23ffc7e0eb2"
       }
     }
   }
