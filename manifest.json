@@ -1,22 +1,22 @@
 {
-  "latest": "2.56",
+  "latest": "2.57",
   "app_min": "0.93",
   "app_url": {
     "android": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/android/HytaleSurvivor-0.93.apk",
     "windows": "https://github.com/moportor6-art/Hytale-Survivor/raw/main/builds/windows/0.93.zip"
   },
-  "notes": "Valle de los dinosaurios, animaciones de todos los monstruos, +info y 13 pasivas",
+  "notes": "Voces y gestos por pueblo, invocados que te cubren y mazmorras que se ven",
   "layers": {
-    "2.56": {
+    "2.57": {
       "android": {
-        "file": "capa-2.56-android.pck",
-        "size": 3278256,
-        "md5": "7708747f3a0014f85210c23ffc7e0eb2"
+        "file": "capa-2.57-android.pck",
+        "size": 3291188,
+        "md5": "0cda910f6890965cb560f03100a4afc1"
       },
       "windows": {
-        "file": "capa-2.56-windows.pck",
-        "size": 3278256,
-        "md5": "7708747f3a0014f85210c23ffc7e0eb2"
+        "file": "capa-2.57-windows.pck",
+        "size": 3291188,
+        "md5": "0cda910f6890965cb560f03100a4afc1"
       }
     }
   }
